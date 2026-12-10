@@ -1,0 +1,29 @@
+{
+  "name": "gym",
+  "version": "1.0.0",
+  "private": true,
+  "description": "جیم — دفترچه تمرین باشگاه، نسخه وب فارسی",
+  "scripts": {
+    "dev": "next dev -p 3000 -H 0.0.0.0",
+    "build": "next build",
+    "start": "next start -p 3000 -H 0.0.0.0",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "lucide-react": "^1.88.0",
+    "next": "16.5.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "recharts": "3.11.3",
+    "vazirmatn": "33.0.3",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5"
+  }
+}
