@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+/* ===== پالت رنگ جیم — دارک پیش‌فرض، لایت با data-theme ===== */
+:root,
+:root[data-theme="dark"] {
+  --bg: #090b10;
+  --surface: #12161f;
+  --surface2: #1a2030;
+  --line: #232b3d;
+  --fg: #edf1f7;
+  --muted: #8b95a8;
+  --brand: #f97316;
+  --brand2: #fb923c;
+  --good: #34d399;
+  --bad: #fb7185;
+  --info: #38bdf8;
+  --gold: #fbbf24;
+  --glow1: rgba(249, 115, 22, 0.13);
+  --glow2: rgba(56, 189, 248, 0.09);
+  --shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.55);
+  --muscle: #94a3c0;
+}
+:root[data-theme="light"] {
+  --bg: #f4f5f9;
+  --surface: #ffffff;
+  --surface2: #eef1f6;
+  --line: #dfe3ec;
+  --fg: #171a21;
+  --muted: #6a7284;
+  --brand: #ea580c;
+  --brand2: #f97316;
+  --good: #16a34a;
+  --bad: #e11d48;
+  --info: #0284c7;
+  --gold: #d97706;
+  --glow1: rgba(249, 115, 22, 0.07);
+  --glow2: rgba(56, 189, 248, 0.05);
+  --shadow: 0 10px 26px -14px rgba(23, 26, 33, 0.18);
+  --muscle: #c8cede;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface2: var(--surface2);
+  --color-line: var(--line);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand2: var(--brand2);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+  --color-info: var(--info);
+  --color-gold: var(--gold);
+  --font-sans: "Vazirmatn", ui-sans-serif, system-ui, "Segoe UI", Tahoma, sans-serif;
+}
+
+/* ===== پایه ===== */
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background:
+    radial-gradient(1100px 520px at 88% -8%, var(--glow1), transparent 62%),
+    radial-gradient(900px 480px at -6% 108%, var(--glow2), transparent 60%),
+    var(--bg);
+  min-height: 100dvh;
+}
+::selection {
+  background: var(--brand);
+  color: #fff;
+}
+* {
+  border-color: var(--line);
+}
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+/* اسکرول‌بار باریک */
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--surface2);
+  border-radius: 99px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--line);
+}
+
+/* بدون دکمه‌های افزایش/کاهش در input عددی */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+/* ===== انیمیشن‌ها ===== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes softPulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+@keyframes shimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
+.anim-page {
+  animation: fadeUp 0.4s ease both;
+}
+.anim-pop {
+  animation: popIn 0.22s ease both;
+}
+.anim-pulse {
+  animation: softPulse 1.2s ease infinite;
+}
+.skel {
+  background: linear-gradient(90deg, var(--surface) 25%, var(--surface2) 50%, var(--surface) 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s infinite linear;
+  border-radius: 14px;
+}
+
+/* ===== ابزارها ===== */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+.ltr-inline {
+  direction: ltr;
+  display: inline-block;
+  unicode-bidi: isolate;
+}
+/* حلقه پیشرفت SVG هموار */
+.ring-t {
+  transition: stroke-dashoffset 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
