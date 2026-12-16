@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   },
   description:
     "جیم؛ دفترچه تمرین باشگاه به زبان فارسی: ثبت جلسات و ست‌ها، تایمر استراحت، پیشرفت و رکوردها، نقشه عضلات، تغذیه و برنامه تمرینی — بدون حساب کاربری، داده فقط نزد خودتان.",
-  icons: [{ url: "/icon.svg", type: "image/svg+xml" }],
+  icons: [{ url: process.env.NEXT_EXPORT === "1" ? "/Gym/icon.svg" : "/icon.svg", type: "image/svg+xml" }],
 };
 
 export const viewport: Viewport = {
