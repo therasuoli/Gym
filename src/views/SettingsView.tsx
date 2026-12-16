@@ -3,7 +3,7 @@
 
 import { useRef, useState } from "react";
 import {
-  Database, Download, Info, RotateCcw, Scale, Timer, Target, Upload, User,
+  Database, Download, Info, RotateCcw, Scale, Target, Upload, User,
 } from "lucide-react";
 import { useGym } from "@/lib/store";
 import { downloadText, faNum } from "@/lib/utils";
@@ -176,17 +176,7 @@ export function SettingsView() {
           <p>
             <span className="font-extrabold text-fg">جیم</span> — دفترچه تمرین باشگاه به زبان فارسی؛ نسخه ۱٫۰٫۰
           </p>
-          <p>
-            یک پیاده‌سازی مستقل و متن‌باز که از اپ{" "}
-            <a href="https://github.com/InLitX/GymMane" target="_blank" rel="noopener noreferrer" className="text-brand hover:underline">GymMane</a>{" "}
-            الهام گرفته است. فونت{" "}
-            <a href="https://github.com/rastikerdar/vazirmatn" target="_blank" rel="noopener noreferrer" className="text-brand hover:underline">وزیرمتن</a>{" "}
-            و آیکون‌های{" "}
-            <a href="https://lucide.dev" target="_blank" rel="noopener noreferrer" className="text-brand hover:underline">Lucide</a>.
-          </p>
-          <p className="flex items-center gap-1.5 mt-1">
-            <Timer size={13} /> بدون حساب کاربری، بدون سرور، بدون ردیابی.
-          </p>
+          <p className="font-bold text-fg">توسعه و طراحی هادی رسولی</p>
         </div>
       </Card>
 
