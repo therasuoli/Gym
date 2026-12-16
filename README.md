@@ -53,6 +53,22 @@ npm run build
 npm start
 ```
 
+## انتشار روی GitHub Pages
+
+این پروژه بدون سرور هم اجرا می‌شود (همه داده‌ها سمت مرورگر هستند). برای خروجی استاتیک:
+
+```sh
+npm run build:static
+```
+
+پوشه‌ی <span dir="ltr">`out/`</span> ساخته می‌شود؛ کافی است محتوای آن را روی GitHub Pages منتشر کنید:
+
+1. در تنظیمات مخزن، بخش **Pages** را باز کنید.
+2. Source را روی **GitHub Actions** بگذارید و یک Action ساده بسازید که پس از `npm run build:static` پوشه‌ی `out/` را منتشر کند.
+3. فایل <span dir="ltr">`.nojekyll`</span> (از قبل در پروژه هست) باعث می‌شود پوشه‌ی <span dir="ltr">`_next/`</span> درست سرو شود.
+
+همچنین می‌توانید مستقیم روی [Vercel](https://vercel.com) دیپلوی کنید — بدون هیچ تغییری.
+
 ## پشته فناوری
 
 <span dir="ltr">Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · Zustand · Recharts · Vazirmatn</span>

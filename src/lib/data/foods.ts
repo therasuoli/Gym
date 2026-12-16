@@ -21,7 +21,7 @@ export const FOODS: Food[] = [
   { id: "beef-mince", name: "گوشت چرخ‌کرده گوساله", ...g(240, 26, 0, 14) },
   { id: "beef-steak", name: "استیک گوساله", ...g(217, 27, 0, 11) },
   { id: "lamb-chop", name: "چرخ گوشت گوسفند", ...g(282, 25, 0, 19) },
-  { id: "turkey-breast", name: "سینه بوقلمون", ...g(135, 29, 1.7) },
+  { id: "turkey-breast", name: "سینه بوقلمون", ...g(135, 29, 1.7, 1.2) },
   { id: "fish-trout", name: "قزل‌آلا", ...g(168, 21, 0, 8.7) },
   { id: "fish-white", name: "ماهی سفید", ...g(105, 20, 0, 2.3) },
   { id: "shrimp", name: "میگو پخته", ...g(99, 24, 0, 0.3) },
