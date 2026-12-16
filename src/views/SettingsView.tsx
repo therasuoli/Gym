@@ -174,7 +174,7 @@ export function SettingsView() {
       <Card title="درباره جیم">
         <div className="text-[12px] leading-7 text-muted">
           <p>
-            <span className="font-extrabold text-fg">جیم</span> — دفترچه تمرین باشگاه به زبان فارسی؛ نسخه ۱٫۰٫۰
+            <span className="font-extrabold text-fg">جیم</span> — دفترچه تمرین باشگاه به زبان فارسی؛ نسخه ۱٫۱٫۰
           </p>
           <p className="font-bold text-fg">توسعه و طراحی هادی رسولی</p>
         </div>

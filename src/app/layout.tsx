@@ -9,14 +9,26 @@ export const metadata: Metadata = {
     template: "%s | جیم",
   },
   description:
-    "جیم؛ دفترچه تمرین باشگاه به زبان فارسی: ثبت جلسات و ست‌ها، تایمر استراحت، پیشرفت و رکوردها، نقشه عضلات، تغذیه و برنامه تمرینی — بدون حساب کاربری، داده فقط نزد خودتان.",
-  icons: [{ url: process.env.NEXT_EXPORT === "1" ? "/Gym/icon.svg" : "/icon.svg", type: "image/svg+xml" }],
+    "جیم؛ دفترچه تمرین باشگاه به زبان فارسی: ثبت جلسات و ست‌ها، تایمر استراحت، پیشرفت و رکوردها، نقشه عضلات، آموزش تصویری حرکات، تغذیه و برنامه تمرینی — بدون حساب کاربری، داده فقط نزد شما.",
+  applicationName: "جیم",
+  manifest: process.env.NEXT_EXPORT === "1" ? "/Gym/manifest.webmanifest" : "/manifest.webmanifest",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "black-translucent",
+    title: "جیم",
+  },
+  icons: {
+    icon: [{ url: process.env.NEXT_EXPORT === "1" ? "/Gym/icon.svg" : "/icon.svg", type: "image/svg+xml" }],
+    apple: [{ url: process.env.NEXT_EXPORT === "1" ? "/Gym/apple-touch-icon.png" : "/apple-touch-icon.png" }],
+  },
 };
 
 export const viewport: Viewport = {
   themeColor: "#090b10",
   width: "device-width",
   initialScale: 1,
+  /* برای صفحه‌های ناچ/ایاف روی موبایل */
+  viewportFit: "cover",
 };
 
 /* جلوگیری از پرش رنگ قبل از بارگذاری */

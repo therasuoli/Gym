@@ -112,7 +112,7 @@ export function LibraryView() {
         className="text-right flex flex-col rounded-2xl border border-line bg-surface overflow-hidden hover:border-brand/50 transition-all active:scale-[0.99]"
       >
         <div className="bg-surface2 border-b border-line">
-          <ExerciseAnimation exercise={e} className="w-full h-40" />
+          <ExerciseAnimation exercise={e} className="w-full h-36 sm:h-44" />
         </div>
         <div className="p-3.5 flex flex-col gap-2">
           <p className="text-[13px] font-bold flex items-center gap-1.5 flex-wrap">
@@ -286,7 +286,7 @@ export function LibraryView() {
             {detail && (
               <div className="flex flex-col gap-4">
                 <div className="rounded-2xl bg-surface2 border border-line overflow-hidden">
-                  <ExerciseAnimation exercise={detail} className="w-full h-44" />
+                  <ExerciseAnimation exercise={detail} className="w-full h-40 sm:h-48" />
                 </div>
                 <div className="flex gap-1.5 flex-wrap">
                   <Tag tone="brand">{MUSCLE_LABEL[detail.primary]}</Tag>
@@ -362,7 +362,7 @@ export function LibraryView() {
           return (
             <div className="flex flex-col gap-4">
               <div className="rounded-2xl bg-surface2 border border-line overflow-hidden">
-                <ExerciseAnimation exercise={learnEx} className="w-full h-56" />
+                <ExerciseAnimation exercise={learnEx} className="w-full h-52 sm:h-64" controls />
               </div>
               <div className="flex gap-1.5 flex-wrap">
                 <Tag tone="brand">{MUSCLE_LABEL[learnEx.primary]}</Tag>

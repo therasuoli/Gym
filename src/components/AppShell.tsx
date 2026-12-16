@@ -278,7 +278,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         </nav>
 
         <div className="mt-auto px-1.5 text-[11px] text-muted leading-5">
-          نسخه ۱٫۰٫۰ — داده‌ها فقط روی این دستگاه
+          نسخه ۱٫۱٫۰ — داده‌ها فقط روی این دستگاه
         </div>
       </aside>
 

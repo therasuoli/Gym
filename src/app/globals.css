@@ -65,6 +65,10 @@ body {
     radial-gradient(900px 480px at -6% 108%, var(--glow2), transparent 60%),
     var(--bg);
   min-height: 100dvh;
+  /* بهینه‌سازی موبایل: بدون های‌لایت لمسی، بدون کش‌ارتجاعی و بزرگ‌نمایی ناخواسته */
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior-y: none;
 }
 ::selection {
   background: var(--brand);
@@ -179,4 +183,12 @@ input[type="number"] {
 /* حلقه پیشرفت SVG هموار */
 .ring-t {
   transition: stroke-dashoffset 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ===== موبایل: ادراک لمسی بهتر ===== */
+@media (hover: none) {
+  /* روی دستگاه لمسی افکت هاور را کم کن — فقط بازخورد اکتیو */
+  .anim-pop, .transition-all, .transition-colors {
+    transition-duration: 0.12s;
+  }
 }
